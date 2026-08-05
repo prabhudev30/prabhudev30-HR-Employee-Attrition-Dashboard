@@ -37,3 +37,7 @@ The Power BI dashboard file is available:
 
 ## Author
 Prabhu Dev
+
+## Dashboard Preview
+
+![HR Employee Attrition Dashboard](dashboard.png)
